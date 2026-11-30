@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luanti Zaklęcia — Ściągawka MineClone2 / VoxeLibre / Mineclonia</title>
+    <meta
+      name="description"
+      content="Interaktywna ściągawka zaklęć i symulator konfliktów do gier Luanti (MineClone2, VoxeLibre, Mineclonia)."
+    />
+    <meta
+      property="og:title"
+      content="Luanti Zaklęcia — Ściągawka MineClone2 / VoxeLibre / Mineclonia"
+    />
+    <meta
+      property="og:description"
+      content="Interaktywna ściągawka zaklęć i symulator konfliktów do gier Luanti (MineClone2, VoxeLibre, Mineclonia)."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <header class="topbar">
+        <div class="topbar-inner">
+          <a href="#top" class="brand" id="brand-reset">
+            <svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4 18h16v3H4v-3zm2-4h12v3H6v-3zm3-9h6l2 4-5 4-5-4 2-4z"
+                fill="currentColor"
+              />
+            </svg>
+            <span class="brand-title">Luanti Zaklęcia</span>
+          </a>
+
+          <nav class="mode-tabs" role="tablist" aria-label="Tryb przeglądania">
+            <button
+              type="button"
+              role="tab"
+              id="tab-items"
+              class="mode-tab is-active"
+              data-mode="items"
+              aria-selected="true"
+            >
+              Wybierz przedmiot
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-enchantments"
+              class="mode-tab"
+              data-mode="enchantments"
+              aria-selected="false"
+            >
+              Wybierz zaklęcie
+            </button>
+          </nav>
+
+          <div class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M10.5 3a7.5 7.5 0 0 1 5.96 12.04l4.25 4.25-1.42 1.42-4.25-4.25A7.5 7.5 0 1 1 10.5 3zm0 2a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11z"
+                fill="currentColor"
+              />
+            </svg>
+            <input
+              type="search"
+              id="global-search"
+              class="search-input"
+              placeholder="Szukaj przedmiotu lub zaklęcia (PL / EN)..."
+              autocomplete="off"
+              spellcheck="false"
+              aria-label="Szukaj przedmiotu lub zaklęcia"
+            />
+            <button
+              type="button"
+              id="search-clear"
+              class="search-clear"
+              aria-label="Wyczyść wyszukiwanie"
+              hidden
+            >
+              ✕
+            </button>
+            <kbd class="search-kbd" aria-hidden="true">/</kbd>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace" id="workspace">
+        <!-- Rendered dynamically by /src/app.js -->
+      </main>
+
+      <footer class="footer">
+        <div class="footer-inner">
+          <span>Luanti · MineClone2 / VoxeLibre / Mineclonia</span>
+          <span aria-hidden="true">·</span>
+          <span id="footer-stats" class="tabular"></span>
+          <span aria-hidden="true">·</span>
+          <span>Skrót: <kbd class="inline-kbd">/</kbd> szukaj, <kbd class="inline-kbd">Esc</kbd> wyczyść</span>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/app.js"></script>
+  </body>
+</html>
